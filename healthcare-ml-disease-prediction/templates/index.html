@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Disease Prediction</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Disease Risk Prediction</h2>
+<form method="POST">
+Age: <input name="age"><br>
+Blood Pressure: <input name="bp"><br>
+Glucose: <input name="glucose"><br>
+BMI: <input name="bmi"><br>
+<button type="submit">Predict</button>
+</form>
+
+{% if prediction is not none %}
+<h3>Prediction Result: {{ prediction }}</h3>
+{% endif %}
+</body>
+</html>
